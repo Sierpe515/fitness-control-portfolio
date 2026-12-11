@@ -1,5 +1,7 @@
 # Fitness Control
 
+<img src="capturas/logo-fitness-control.png" width="96" height="96" align="right" alt="Logo de Fitness Control, una calavera roja con asa de pesa rusa.">
+
 Fitness Control es una app Android que reúne el diario de entrenamiento, el creador de rutinas y un coach de IA que conoce tus sesiones anteriores. La diseñé para resolver preguntas que me surgían en el gimnasio. ¿He progresado en dominadas si hago las mismas repeticiones con menos asistencia? ¿Qué rutina encaja esta semana si vuelvo a entrenar después de un parón? Para responder hace falta conservar cómo se hizo cada ejercicio y qué se buscaba ese día.
 
 **Proyecto personal de Fernando · Android · Versión estable 1.14.0 en uso con testers**

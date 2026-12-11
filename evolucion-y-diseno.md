@@ -38,6 +38,8 @@ En diciembre, la gráfica de evolución también permitía activar «Ver subrond
 
 **La identidad también se mueve.** El icono combina una calavera con el asa de una pesa rusa. En la animación de entrada, la pesa golpea el cristal, cae y se asienta antes de que baje el rótulo «Fitness Control». Durante el entrenamiento, los elementos más visibles pasan a ser el contador, el peso y la marca de ronda completada.
 
+[<img src="capturas/arranque-fitness-control.gif" width="216" height="360" alt="La pesa con forma de calavera golpea el cristal, cae, se balancea y se detiene mientras se enciende el rótulo Fitness Control.">](capturas/arranque-fitness-control.gif)
+
 Los cinco recortes de archivo conservan los píxeles de las capturas tomadas durante el desarrollo. Las fechas bajo las que se presentan corresponden a las imágenes. La gráfica de la interfaz posterior es una demostración con datos ficticios.
 
 [Volver a la presentación de Fitness Control](README.md)
