@@ -34,6 +34,16 @@ El acompañamiento también llega sin abrir una conversación. Puedes recibir un
 
 [Explorar todas las funcionalidades, con ejemplos de uso](funcionalidades.md)
 
+## Evolución y diseño
+
+En septiembre de 2026, cuatro columnas bastaban para anotar cuatro rondas. En noviembre, el botón «+» de una ronda ya permitía desplegar las miniseries de un *rest-pause*. Estos dos recortes muestran cómo cambió la ficha a medida que la probábamos en el gimnasio.
+
+| 3 de septiembre · Una columna por ronda | 30 de noviembre · Miniseries dentro de R1 |
+| --- | --- |
+| [<img src="capturas/2026-09-03-rondas-en-columnas.png" width="265" alt="Primer formulario de peso y repeticiones, atenuado por el aviso del coach.">](capturas/2026-09-03-rondas-en-columnas.png) | [<img src="capturas/2026-11-30-miniseries.png" width="265" alt="Ficha de rest-pause con R1.1 y R1.2 agrupadas bajo R1.">](capturas/2026-11-30-miniseries.png) |
+
+El archivo de diseño también recoge las pruebas del título, los iconos musculares y las dos versiones del selector de press banca. [Recorrer la evolución de la app y sus decisiones de diseño](evolucion-y-diseno.md)
+
 ## Cómo la he desarrollado
 
 La primera versión nació de mi propia planificación de entrenamiento. Definí el catálogo, las variantes y qué información merece la pena introducir entre series. Trabajé primero con **Claude** y continué con **Codex de OpenAI** como asistentes de programación. Yo marco las prioridades, decido cómo debe comportarse la app y contrasto los cambios en el gimnasio y con testers.
@@ -61,4 +71,4 @@ Mantengo una edición **Dev** junto a la estable en el mismo móvil. Antes de ca
 | [Un descanso que avisa una sola vez](casos/avisos-de-descanso.md) | Percibir el fin del descanso mientras se entrena y mantener una sola notificación al bloquear el móvil. |
 | [Un coach con voz propia](casos/voz-del-coach.md) | Convertir un resumen de cifras en una observación con personalidad y un consejo que se pueda llevar al gimnasio. |
 
-Las capturas son vistas de demostración renderizadas en el PC a partir de los componentes de la app. Las fechas, pesos, repeticiones y el mensaje de ejemplo se prepararon para este portfolio.
+Las pantallas de evolución, descanso y consejo de los casos de desarrollo son demostraciones con datos ficticios. El recorrido de diseño usa recortes fechados de las pantallas originales.
