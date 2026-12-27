@@ -10,6 +10,8 @@ Fitness Control acompaña el entrenamiento desde que eliges qué hacer hasta que
 
 **Rutinas propuestas por el coach.** Desde el rack o desde Consejo del coach puedes pedir una propuesta. El campo «¿Qué quieres trabajar?» es opcional. Una petición como «Hoy tengo media hora y dos mancuernas» permite combinar esa limitación con tu historial. El coach puede dar continuidad al trabajo habitual o proponer un ejercicio si aprecia una carencia. La propuesta se abre en el creador. Puedes pedir un cambio con tus palabras, editarla tú mismo o retomarla como borrador antes de guardarla en el rack.
 
+**Guía de ejercicios.** Al elegir una variante puedes consultar el movimiento en 3D y leer su técnica. El visor permite girar el modelo y acercar la cámara. Hay 98 demostraciones en cada uno de los dos modelos. [Ver el trabajo de animación y revisión](casos/guia-3d.md)
+
 ## Durante la sesión
 
 **El objetivo del día.** Hay 13 tipos de entrenamiento. Normal, Fuerza, Hipertrofia, Potencia y explosividad y Resistencia muscular describen distintas intenciones de trabajo. Cardio, HIIT, Circuito, Funcional / CrossFit, Mixto / híbrido y Deporte específico cubren otras formas de organizar la sesión. Movilidad y Vuelta al entrenamiento tienen opciones propias. Esta última le da al coach un contexto para interpretar cargas más bajas de lo habitual al retomar la actividad.
@@ -21,6 +23,20 @@ Fitness Control acompaña el entrenamiento desde que eliges qué hacer hasta que
 **Esfuerzo y pulsaciones.** El RPE registra cómo de exigente te ha parecido el ejercicio. Puedes añadir las pulsaciones por minuto (PPM) que marca el reloj justo al terminar. El coach puede interpretarlas junto con el esfuerzo percibido, el tipo de trabajo y los registros comparables.
 
 **Menos escritura entre series.** Autocompletar recupera lo registrado para la variante elegida. Si es la primera vez que registras esa variante, puedes rellenar la primera ronda y copiar sus valores a las siguientes. Al acabar, una vista previa permite revisar el orden, añadir un comentario y enviar la sesión.
+
+**Ayuda en fuerza.** El interruptor «Con spoteo» permite indicar que alguien te ayudó en el ejercicio, también en superseries. El coach tiene en cuenta ese dato al comparar cargas. Las sesiones antiguas conservan el dato sin especificar.
+
+**Entrenamientos ya terminados.** Si eliges una fecha pasada o fijas manualmente una hora de fin de hoy que ya pasó, se ocultan el avatar, el chat y las sugerencias de carga. El coach puede valorar el entrenamiento al enviarlo. Una hora de inicio pasada o el fin automático por sí solos permiten seguir recibiendo avisos en directo.
+
+## El modo RPG
+
+1. **Entrar en la fortaleza.** Activa el modo en Ajustes y elige uno de los ocho guías. El recorrido de bienvenida se puede repetir desde Perfil RPG.
+2. **Confirmar la sesión.** Revisa la fecha y las horas antes de empezar. Una sesión de un día anterior se guarda en el historial deportivo sin activar desafíos ni conceder experiencia.
+3. **Completar rondas.** Autocompletar recupera cifras de entrenamientos anteriores. El juego espera a que confirmes la ronda para contarla.
+4. **Elegir un desafío.** Revisa el ejercicio y la recompensa. Puedes cambiar de material y, cuando haya una alternativa válida, buscar un ejercicio sustituto. Si prefieres dejar el reto para otro día, recházalo antes de aceptarlo para conservar el intento.
+5. **Volver a por un rival.** El Bestiario recoge tus victorias. En Cacería puedes programar para la próxima sesión un rival que rechazaste o que te derrotó. La Vitrina muestra medallas y logros secretos desbloqueados.
+
+[Ver un encuentro con Til en tres pantallas](README.md#un-rpg-que-se-juega-entre-series)
 
 ## Cómo se registra cada protocolo
 
@@ -55,7 +71,7 @@ En Inicio también hay un contador independiente que se puede pausar, reanudar y
 | --- | --- |
 | Mientras entrenas | Si activas los mensajes, el coach puede mostrar una observación breve sobre el ejercicio en curso a partir de sesiones comparables. |
 | Al enviar la sesión | La valoración conjunta relaciona el trabajo realizado con el tipo de sesión, tu historial y el esfuerzo registrado para sugerir qué mantener o ajustar la próxima vez. |
-| Al terminar la semana | El informe reúne varias sesiones y tiene en cuenta las actualizaciones del perfil. Puedes consultarlo en «Feedbacks semanales» y recibir un aviso cuando esté listo. |
+| Al terminar la semana | El informe relaciona tus sesiones con el perfil y aparece en «Feedbacks semanales». Si no has registrado sesiones en los últimos siete días, se omiten el informe y su aviso. |
 | Cuando tienes una pregunta | En «Consejo del coach» puedes preguntar por tu entrenamiento y concretar lo que necesitas en hasta dos seguimientos. El historial conserva preguntas y respuestas y te deja continuar si quedan seguimientos. Desde la misma sección puedes solicitar una rutina editable. |
 
 Puedes elegir entre Formal, Motivador, Científico, Colega canallita y Modo RPG. El canallita usa humor de gimnasio y el RPG narra el esfuerzo en clave de aventura. [Ver un ejemplo del tono canallita](casos/voz-del-coach.md)
